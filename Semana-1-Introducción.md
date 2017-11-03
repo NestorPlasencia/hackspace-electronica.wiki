@@ -25,6 +25,7 @@ Primero el Arduino, existen muchos modelos de arduino de diferente precio y cara
 <p style="max-width: 740px; max-height: 380px" align="center">
   <img  src="https://lh6.googleusercontent.com/guJ-cqTwp8koYurGP_b_Ml_fKTZyzAxxTO1kWiI151Q0ewDHxXVyEJfSSnL2iI-LzIsLI785vqfiIIqieofaTNCfeK2LmeaIP1FOjK1LBWLMZNW0rRUXVBOj7XN_FY9bNtmPHNbcBvOj66eovg">
 </p>
+[Comprar Arduino](http://www.naylampmechatronics.com/arduino-tarjetas/8-arduino-uno-r3.html)
  
 ### Leds
 
@@ -33,12 +34,14 @@ Utilizaremos LEDs, estos diodos emisores de luz se han popularizado muchísimo, 
 <p style="max-width: 740px; max-height: 380px" align="center">
   <img  src="https://lh6.googleusercontent.com/nIRs8yP_KKnzoXublID42Hk9H22kaqWatFWUNanFuEH54wpoA7QLwBudPtx195JzNL-QUh21M8uhYlXVC84godXWj44BnMLAfBINw224BOKRyQO3kYkvi3_WJMZBVmYwZvlYM01-_m1TGkOf-Q">
 </p>
+[Comprar Led](http://www.naylampmechatronics.com/luces-iluminacion/91-led-difuso-5mm.html)
 
 Agrega un Led RGB difuso con el cual se puede iluminar de cualquier color, dependiendo de su configuración. 
 
 <p style="max-width: 740px; max-height: 380px" align="center">
   <img  src="https://lh4.googleusercontent.com/4twiqRWXk_wlAHBDJ-Svswnn1O63Pq6lF3fnx9z1ux46An01w1P6Ciu6Vg0VSI3LxkLTSsxUl07STbLXkWR2WehjqgxnJCL5--QVaZrRzB3ycBAeESVf5orRmD47BHPX6sZUT9m-s2OOL3dScw">
 </p>
+[Comprar Led RGB](http://www.naylampmechatronics.com/luces-iluminacion/259-led-rgb-difuso.html)
 
 ### Potenciometros
 
@@ -47,6 +50,7 @@ También usaremos 3 potenciómetros, estos son reguladores como los diales de vo
 <p style="max-width: 740px; max-height: 380px" align="center">
   <img  src="https://lh5.googleusercontent.com/TsL_SzozeRWsiC42qyY0OmF4IqXiWDyUtRAFO7JvLUBZipqhjW6ah58wFWPZBkfCls9j3hJ99W1HKf2InQ7lKh8D7EQToRYYiNsYKwfsjxoEnVU05KBno-Z0A0b00ocETisxLVXP">
 </p>
+[Comprar Potenciometro](http://www.naylampmechatronics.com/accesorios-y-prototipado/202-trimpot-con-knob-10kohm.html?search_query=potenciometro&results=31)
 
 ### Resistores
 
@@ -55,6 +59,8 @@ Utilizaremos resistores, estos son componentes electrónicos por los cuales la c
 <p style="max-width: 740px; max-height: 380px" align="center">
   <img  src="https://lh5.googleusercontent.com/MRXOgv2B8AhZ2OEg6YkPcj9hFwIxkMtgB8dooi9mGgTWdzjWHXLJLUpTmrIVaAHvy0aFbtDqtO8mQVRqt29KR_vL6iHCwFgFpLSTtcl0HgnDURx9VzYKmNJzcuGLyoeY_7YibXIq">
 </p>
+[Comprar Resistor 330](http://www.naylampmechatronics.com/accesorios-y-prototipado/90-resistencia-330-ohm.html)
+[Comprar Resistor 10k](http://www.naylampmechatronics.com/accesorios-y-prototipado/205-resistencia-10-kohm.html)
 
 ### Pulsador
 
@@ -63,14 +69,17 @@ Todos los días realizamos centenares de clicks. Internamente el mouse contiene 
 <p style="max-width: 740px; max-height: 380px" align="center">
   <img  src="https://lh5.googleusercontent.com/KHL_3Nzoj0vzPNIiP4m9YKjV_Y6JCJBRg0XDnnU6D_4iuqRRx47dDIGZstwd3coHi--GwbNjQt0KWzQZJRvq0phhI_t95iqV9jiSEMSWv_-GCt1Qyf1edpwk4wmpbcLNungEaW--1K-d2VhdJw">
 </p>
+[Comprar Pulsador](http://www.naylampmechatronics.com/accesorios-y-prototipado/211-pulsador-con-cubierta-para-kit.html)
 
-### Pulsador
+### Protoboard
 
 En los circuitos electrónicos es común soldar los componentes a las tarjetas electrónicas, para no tener que hacer este tedioso trabajo utilizaremos una protoboard que nos ayudará a conectar los componentes sin necesidad de soldarlos, y de esta manera poder reutilizarlos.
 
 <p style="max-width: 740px; max-height: 380px" align="center">
   <img  src="https://lh5.googleusercontent.com/qAfBY3-S38YomThm-_6F5fy7ALnquh3pT2sGfM-RbULRBNRIrAvjNB59VfG2mdqVz38WMZX-JbCTsYrEjXHLQO7N72VWo8-kvv7CV4s2FNpTwuig2UPxs3ZsUZu2KCWjjEPOnr3g-tZZCWczVg">
 </p>
+
+[Comprar Protoboard](http://www.naylampmechatronics.com/accesorios-y-prototipado/14-protoboard-400.html)
 
 ### Conexiones
 
@@ -80,7 +89,10 @@ Por último no olvidemos que necesitamos hacer conexiones y necesitaremos conduc
   <img  src="https://lh3.googleusercontent.com/F-wDdpYm4dUk5KOkntT1_TbLUt40lqKiG4sCm_IX0wz82cHV-1VWzxACRCeDAjfYx7ANPYL-ec6IkA77wbPVQUi8Um7YEhAQksTfg_TTlxrVWOHJ7N6cZ-4iiJ0qweYswNqaq2f3U4tyHKSBiA">
 </p>
 
-Si deseas adquirir fisicamente, en [Naylamp Mechatronics](http://www.naylampmechatronics.com/) los encontraras a buen precio.
+[Comprar conexiones](http://www.naylampmechatronics.com/accesorios-y-prototipado/26-cable-para-protoboard.html)
+
+Si deseas adquirir en [Naylamp Mechatronics](http://www.naylampmechatronics.com/), cuentan con un [super kit](http://www.naylampmechatronics.com/kits/92-arduino-starter-kit.html) a muy buen precio.
+
 
 Empezaremos por hacer parpadear un led
 
