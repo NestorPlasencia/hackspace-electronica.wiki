@@ -131,3 +131,5 @@ Copiamos y pegamos el código del hola mundo y procedemos a iniciar la simulaci�
 
 Como observamos el LED realiza un parpadeo con una frecuencia de 600 milisegundos.
 
+Para compartir en la parte superior derecha encontramos el botón SHARE, en Invite People generara un link que deberás compartir para cumplir con el primer reto.
+
