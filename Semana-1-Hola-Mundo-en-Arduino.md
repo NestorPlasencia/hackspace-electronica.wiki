@@ -1,6 +1,6 @@
 # Hola Mundo en Arduino
 
-Hola, amigos, bienvenidos nuevamente, hoy aprenderemos a realizar el Hola mundo de la programación en Arduino.
+Ahora vamos a ver el hola mundo de la programacion en arduino.
 
 Si no tienes una tarjeta no te preocupes, vamos a utilizar un simulador web llamado, [Circuits.io](https://www.tinkercad.com/circuits) de la plataforma thinkercad.
 
@@ -36,8 +36,6 @@ Por ahora solo incluiremos un Arduino UNO en su revisión número 3.
 
 Abrimos el editor de código, aquí veremos dos  formas de programar por bloques y con código.
 
-
-
 <p style="max-width: 740px; max-height: 380px" align="center">
   <img  src="https://lh3.googleusercontent.com/eFvnNzlmRGbrNr4DLEbeJE7f02aPmrwBNvPDwN7_7IpRbMxp5glcJMrHwRd_fc793gciBOVeFh0DKxDgNtWd77aVOll9tBmQLCcigjMAIqjKPnZFpdAHB-leRiK0mCYxsNInNy2Q">
 </p>
@@ -46,9 +44,6 @@ Damos click en el botón block para eliminar esa sección y eliminamos el códig
 
 El hola mundo de Arduino consiste en hacer parpadear un led indefinidamente. 
 
-<p style="max-width: 740px; max-height: 380px" align="center">
-  <img  src="https://media.giphy.com/media/l1LcdasWtIfWrJkRi/giphy.gif">
-</p>
 
 ## Configuración 
 
