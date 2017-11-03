@@ -71,6 +71,8 @@ Por último no olvidemos que necesitamos hacer conexiones y necesitaremos conduc
   <img  src="https://lh3.googleusercontent.com/F-wDdpYm4dUk5KOkntT1_TbLUt40lqKiG4sCm_IX0wz82cHV-1VWzxACRCeDAjfYx7ANPYL-ec6IkA77wbPVQUi8Um7YEhAQksTfg_TTlxrVWOHJ7N6cZ-4iiJ0qweYswNqaq2f3U4tyHKSBiA">
 </p>
 
+Si deseas adquirir fisicamente, en [Naylamp Mechatronics](http://www.naylampmechatronics.com/) los encontraras a buen precio.
+
 ## APRENDIZAJES
 
 Este entrenamiento está estructurado para que aprendas :
