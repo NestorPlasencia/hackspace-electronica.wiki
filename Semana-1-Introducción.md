@@ -1,6 +1,6 @@
 # Introducción
 
-Bienvenidos a este entrenamiento, mi nombre es Nestor Plasencia, en este primer artículo quiero brindarles los principales alcances sobre el entrenamiento.
+Bienvenidos a este entrenamiento, mi nombre es Nestor Plasencia, en este primer artículo quiero brindarles los principales alcances sobre el entrenamiento, ¿Qué es y por qué usar Arduino?
 
 ## REQUISITOS
 
