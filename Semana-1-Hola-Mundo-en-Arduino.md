@@ -125,7 +125,7 @@ void loop() {
 El resumen del algoritmo lo veremos mejor en la siguiente animación
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-  <img  width="900px" src="https://raw.githubusercontent.com/NestorPlasencia/rm_images/83850e018704edc4140c97477edab7bc2e136f19/holamundoarduino.gif">
+  <img  width="900px" src="https://github.com/NestorPlasencia/rm_images/blob/master/holamundoarduino.gif">
 </p>
 
 Copiamos y pegamos el código del hola mundo y procedemos a iniciar la simulación, 
