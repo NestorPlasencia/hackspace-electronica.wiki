@@ -1,4 +1,4 @@
-# ELectronica Basica
+# Electrónica Basica
 
 ## ¿Qué es la electrónica?
 
@@ -218,13 +218,13 @@ Los resistores no son todos iguales, tienen muchos colores, esto se debe a que t
 
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-	<img   src="https://lh6.googleusercontent.com/RF9NHddal2VZgOELChzooopHKjQQepeWwlUMjGR5f_Yazy8BX_JUkzNb_aXwTfRln52NeEQmtm60bq0gBqSk5ZqRKZo41GwQZx4k8lqtpJvU7t_zpZkhAkbGaE_3OHWYGXsOav83">
+	<img   src="https://lh3.googleusercontent.com/JAJfPwsa_sYlREdflxS3nGEoWK_AB89Dt_VCXEtiPvmsV7z-u8wAvS0wSH--x_tjkvqHPDG6--X_ASjmKF5hEugDm_mhMmVBnLX38DqeEXW1aPOWtZ0jAAfK_vXzlBhRiECnJovq">
 </p>
 
 En la tabla siguiente se aprecia el valor de cada color. Cada resistor cuenta con 4 líneas de color.
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-	<img   src="https://lh6.googleusercontent.com/RF9NHddal2VZgOELChzooopHKjQQepeWwlUMjGR5f_Yazy8BX_JUkzNb_aXwTfRln52NeEQmtm60bq0gBqSk5ZqRKZo41GwQZx4k8lqtpJvU7t_zpZkhAkbGaE_3OHWYGXsOav83">
+	<img   src="https://lh6.googleusercontent.com/NFO62gMHhj-orPoNaMy5a5qcNL6PrcaWygySpQ8FaRvgyzMzPQa9G9gBQmsCZEWFH5AbAj1AzwDHht99y0riLM-bQMuoe15Y59hLccu_yAPzl-35KxifWv5hnQRzOUFQQK3WabM0">
 </p>
 
 La primer y segunda líneas las tomamos como un número de dos cifras, en el ejemplo seria 15 la tercera línea es un multiplicador por una potencia de 10 en el ejemplo sería por 100 
