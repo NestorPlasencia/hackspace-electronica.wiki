@@ -14,15 +14,15 @@ Lo primero que tienes que hacer es crearte una cuenta.
   <img  height="300px" src="https://lh3.googleusercontent.com/bl69Ayc5pfywc23j-nP_Rp4zGRjDlFoTQc8catI30wlSIl4IdCFvh20a3xv2hafPeLX-hh0j0ZldECkSRq9-VLWQx7J7UCCV7r4bi0nxLP6gMrp5cg4pTcbHU5v04ij5GsJGGVAk">
 </p>
 
-En la parte lateral se encuentra la pestaña de `circuitos` damos click en ella y vamos a `Create New Circuit`
+En la parte lateral se encuentra la pestaña de `Circuits` damos click en ella y vamos a `Create New Circuit`
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-  <img  src="https://lh6.googleusercontent.com/LKxw61Wn5hRx_4o5x14zinndUStgM4Lnhh3hVoklOYtVNWo1cf9pyy-9nCJUQwzn4VNZJWVKWtJirSMUBKrILsl_VnYeJa7AR6-jK8dkk8N2y6NT5_zkev5Irlb6xDJ5z4uzrL-0">
+  <img   height="300px" src="https://lh6.googleusercontent.com/LKxw61Wn5hRx_4o5x14zinndUStgM4Lnhh3hVoklOYtVNWo1cf9pyy-9nCJUQwzn4VNZJWVKWtJirSMUBKrILsl_VnYeJa7AR6-jK8dkk8N2y6NT5_zkev5Irlb6xDJ5z4uzrL-0">
 </p>
 
-Ahora vamos a `Insertar componentes`
+Ahora vamos a Insertar componentes en la parte superior se encuentra el boton `+Components`
 
-Como vemos, este simulador posee una gran variedad de componentes electrónicos, como Leds, baterías, resistencias, etc,
+Como vemos en la parte inferior, este simulador posee una gran variedad de componentes electrónicos, como Leds, baterías, resistencias, etc,
 
 <p style="max-width: 740px; max-height: 380px" align="center">
   <img  src="https://lh3.googleusercontent.com/LGR0Q4pKUd9XXAwZekj515RlRfIIofq0iiKFy58jGFbp_dhtcy_odAZ1e1M0j4X1hO79ArW6_9DuG0Fwe_QWqxEvW8aAqM1SUieAON4FmzLTRHzdO9HGRCIdvnKhkrMx3kZOnoA3VJQfTUDclA">
