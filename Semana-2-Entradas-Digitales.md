@@ -33,7 +33,7 @@ Para evitar este estado indefinido utilizaremos un resistor pull-down, esto es s
 
 Con esta nueva configuración tendremos 0 lógico cuando el pulsador esté sin presionar y 1 lógico cuando se presiona el pulsador.
 
-Vayamos a  Circuits.io , vamos a continuar con el circuito realizado en Salidas Digitales   en   `+Components`, adicionamos esta vez un `Pushbutton` y otro `Resistor`.
+Vayamos a  [Circuits.io](https://www.tinkercad.com/circuits) , vamos a continuar con el circuito realizado en Salidas Digitales   en   `+Components`, adicionamos esta vez un `Pushbutton` y otro `Resistor`.
 
 <p style="max-width: 740px; max-height: 380px" align="center">
   <img  src="https://lh6.googleusercontent.com/tSHJEfRRmDQV3hmfla6MjizF5E4MINSEEHK_SSb1djhYSqyBuvPtSKaVR2pvE5b58aWneLTWwMHPz9jIT6Oz9xBo1k06M9hXWr6C5Ungmuz5IdBafpIBssQmD2FAhFzl7C28D2WC">
