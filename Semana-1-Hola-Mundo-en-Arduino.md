@@ -28,13 +28,13 @@ Como vemos en la parte inferior, este simulador posee una gran variedad de compo
   <img  src="https://lh3.googleusercontent.com/LGR0Q4pKUd9XXAwZekj515RlRfIIofq0iiKFy58jGFbp_dhtcy_odAZ1e1M0j4X1hO79ArW6_9DuG0Fwe_QWqxEvW8aAqM1SUieAON4FmzLTRHzdO9HGRCIdvnKhkrMx3kZOnoA3VJQfTUDclA">
 </p>
  
-Por ahora solo incluiremos un `Arduino UNO` en su revisión número 3.
+Por ahora solo incluiremos un `Arduino UNO R3`. Da click al componente y arrastralo a la pantalla central.
 
 <p style="max-width: 740px; max-height: 380px" align="center">
   <img  src="https://lh3.googleusercontent.com/KfKcb9rihJDwPrYAx6ZykFdZn0TIG9QGV1hGEQVVmNbsqHCYcDmX4vezrLh1UaGOQG6lk318Z_RgdHnSliHu2HwQ9ftSkQoD5B0ZnA2eKVIqRcB6POPC_yzHD1lRB3vpX8cK8-rI">
 </p>
 
-Abrimos el `editor de código`, aquí veremos dos  formas de programar por bloques y con código.
+Abrimos el editor de código con el boton de la parte superior `Code Editor`, aquí veremos dos formas de programar por bloques y con código.
 
 <p style="max-width: 740px; max-height: 380px" align="center">
   <img  src="https://lh3.googleusercontent.com/eFvnNzlmRGbrNr4DLEbeJE7f02aPmrwBNvPDwN7_7IpRbMxp5glcJMrHwRd_fc793gciBOVeFh0DKxDgNtWd77aVOll9tBmQLCcigjMAIqjKPnZFpdAHB-leRiK0mCYxsNInNy2Q">
@@ -123,7 +123,7 @@ El resumen del algoritmo lo veremos mejor en la siguiente animación
   <img  width="900px" src="https://github.com/NestorPlasencia/rm_images/blob/master/holamundoarduino.gif">
 </p>
 
-Copiamos y pegamos el código del hola mundo y procedemos a `iniciar la simulación`, 
+Copiamos y pegamos el código del hola mundo y procedemos a iniciar la simulación con el boton `Upload and Run`, 
 
 <p style="max-width: 740px; max-height: 380px" align="center">
   <img  src="https://media.giphy.com/media/3ohBV4yL6LofZsHtgA/giphy.gif">
