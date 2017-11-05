@@ -1,4 +1,4 @@
-# Electrónica Basica
+# ELectronica Basica
 
 ## ¿Qué es la electrónica?
 
@@ -136,7 +136,7 @@ Las luces LED, ya no son algo desconocido, los encontramos en el dia a dia, en l
 
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-	<img  src="https://lh5.googleusercontent.com/usJ43FRf4vALB_c2YAn5auRHduZcDK0d2ZlpOThSCZthKnlaAhh5Ok9DiNTwz9-mv-tgMXNYZSBi0Eqeff0nIEMqJiql_USS8wXKt3VVn4dVy1UTEwBG8s7mbt3rRddUq4Hu0T1i">
+	<img  width="300px" src="https://lh5.googleusercontent.com/usJ43FRf4vALB_c2YAn5auRHduZcDK0d2ZlpOThSCZthKnlaAhh5Ok9DiNTwz9-mv-tgMXNYZSBi0Eqeff0nIEMqJiql_USS8wXKt3VVn4dVy1UTEwBG8s7mbt3rRddUq4Hu0T1i">
 </p>
 
 
@@ -175,7 +175,7 @@ Otra aspecto importante de un led es el voltaje con el que se alimenta, generalm
 
 ## Conexion LED - ARDUINO
 
-Si conectamos directamente el led a las fuentes de alimentación de arduino que posee 5V,, el LED se funde ya que la corriente que circula por él es de 50 A, que es demasiado elevada.
+Si conectamos directamente el led a las fuentes de alimentación de arduino que posee 5V, el LED se funde ya que la corriente que circula por él es de 50 A, que es demasiado elevada.
 
 <p style="max-width: 740px; max-height: 380px" align="center">
   <img   src="https://github.com/NestorPlasencia/rm_images/blob/master/fundicionled.gif">
@@ -218,7 +218,7 @@ Los resistores no son todos iguales, tienen muchos colores, esto se debe a que t
 
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-	<img   src="https://lh3.googleusercontent.com/JAJfPwsa_sYlREdflxS3nGEoWK_AB89Dt_VCXEtiPvmsV7z-u8wAvS0wSH--x_tjkvqHPDG6--X_ASjmKF5hEugDm_mhMmVBnLX38DqeEXW1aPOWtZ0jAAfK_vXzlBhRiECnJovq">
+	<img  width="300px" src="https://lh3.googleusercontent.com/JAJfPwsa_sYlREdflxS3nGEoWK_AB89Dt_VCXEtiPvmsV7z-u8wAvS0wSH--x_tjkvqHPDG6--X_ASjmKF5hEugDm_mhMmVBnLX38DqeEXW1aPOWtZ0jAAfK_vXzlBhRiECnJovq">
 </p>
 
 En la tabla siguiente se aprecia el valor de cada color. Cada resistor cuenta con 4 líneas de color.
