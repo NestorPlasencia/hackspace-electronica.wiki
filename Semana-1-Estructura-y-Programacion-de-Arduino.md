@@ -141,7 +141,7 @@ En la programación de microcontroladores es normal que el programa principal se
 Una variable es la manera de codificar, representar y almacenar un valor o un valor dentro de un programa y así facilitar su manipulación. Las variables son almacenadas en la memoria del microcontrolador. Para que Arduino consiga realizar las tareas que le asignamos necesita el procesamiento e interpretación de estos datos.  
 
 ```c_cpp
-int a = 5;
+byte  a = 5;
 ```
 
 Hagamos una abstracción.
@@ -149,7 +149,7 @@ Hagamos una abstracción.
 Consideremos a las variables como los cajones de un armario, cada uno tiene una etiqueta describiendo el contenido, acompañado de un tipo que indicará el número de cajones necesarios para almacenar un contenido y dentro se encuentra el valor de la variable como el contenido del cajón.
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-  <img  src="https://lh4.googleusercontent.com/rpgZvN9WWM1tdhsJQbRox19s3GXsIAazR4PmpUvPUy9rnSZBWHOKY1REjcIrGHzuhVY3CAa9bJjF3pTHRZH4CvEu0XMklxDdREuQPD48pFfzJk312afSMQ80yEmO3YUJbQdhnDI0">
+  <img  src="https://lh4.googleusercontent.com/ksYHpquwT1i_MLRDOoo37T_37fEQO_1fAUT_3qQZXhL1g8l6SBzIOGcyppbXAF3X8n4wf_6Ddwh4jz6UPzAkfw-FE6PY1_7-XkWEYGM3VZtfChE0SjrkmbNrowJBbQr_7zOzw3S-">
 </p>
 
 ## Tipos de dato en Arduino
@@ -190,6 +190,10 @@ int Pin;
 <p style="max-width: 740px; max-height: 380px" align="center">
   <img  src="https://lh5.googleusercontent.com/tWTpMWIKYrbeVZpTPA5vW3GE2jwTSrAi6CV7SsLSwIjCitUH7ITo7ZEFu4ctzk3KGD42jaW_yg3H12AtFAHjXQLx8ANXn5m4cscTnAmEuRSejAkC9m8kEwApAIMG5bQeCGePmniG">
 </p>
+
+```c_cpp
+int Pin = 5;
+```
 
 <p style="max-width: 740px; max-height: 380px" align="center">
   <img  src="https://lh3.googleusercontent.com/T8Pms5xaZyMsRnlX8ctWk0rGRRJM7oORjSzY1lbkYktj4JkUwXP14qy_oTZyIvUcu3CYao5sZpRcgrUYA64xYq9uYHEjij0rYYGWB3a2akFK4-87qcah8j68PRYvKS9q1r_ii-9b">
@@ -327,3 +331,4 @@ Una línea de comentario empieza con // y terminan con la siguiente línea de c�
 Una línea de comentario se utiliza a menudo después de una instrucción, para proporcionar más información acerca de lo que hace ésta o para recordarla más adelante.
 
 Con esto hemos finalizado el presente artículo, los espero en el siguiente para aprender más de  Arduino.
+
