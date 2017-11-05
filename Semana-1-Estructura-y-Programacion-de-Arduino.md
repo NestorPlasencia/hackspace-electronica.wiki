@@ -173,24 +173,37 @@ Entre los más importantes y usados tenemos:
 
 Un array es una colección de variables de un mismo tipo, que comparten la misma etiqueta o nombre.
 
+<p style="max-width: 740px; max-height: 380px" align="center">
+  <img  src="https://lh4.googleusercontent.com/CfpJkGY9_ETyJPpAnQvO3aHVjMRgJ1tbFIfSRV1TmBjBeS0iUv_saB0NdowpFw-ZtNEg5cxrhbR7XFh_XO_uJ5Wfce4n7OilbPrV8J_NJscKX3KWmOxmI8iLRA-73yScVZ7zYrQv">
+</p>
+
 ### Declaración
  
 La sintaxis para declarar un array es simple solo agregamos corchetes al nombre de la variable, tener en cuenta que este array no posee un tamaño determinado. 
 
-
-### Variable
+#### Variable
 
 ```c_cpp
 int Pin;
 ```
 
+<p style="max-width: 740px; max-height: 380px" align="center">
+  <img  src="https://lh5.googleusercontent.com/tWTpMWIKYrbeVZpTPA5vW3GE2jwTSrAi6CV7SsLSwIjCitUH7ITo7ZEFu4ctzk3KGD42jaW_yg3H12AtFAHjXQLx8ANXn5m4cscTnAmEuRSejAkC9m8kEwApAIMG5bQeCGePmniG">
+</p>
 
-### Array
+<p style="max-width: 740px; max-height: 380px" align="center">
+  <img  src="https://lh3.googleusercontent.com/T8Pms5xaZyMsRnlX8ctWk0rGRRJM7oORjSzY1lbkYktj4JkUwXP14qy_oTZyIvUcu3CYao5sZpRcgrUYA64xYq9uYHEjij0rYYGWB3a2akFK4-87qcah8j68PRYvKS9q1r_ii-9b">
+</p>
+
+#### Array
 
 ```c_cpp
 int Pins[];
 ```
 
+<p style="max-width: 740px; max-height: 380px" align="center">
+  <img  src="https://lh5.googleusercontent.com/XMr9JjiRY1vkYdq-wGeKZDvQJHv_3BRBNdTtXia978J4sufnigGyF3HGBLLH79o3aSyXtK5Y24f6gynivRLFQ1z-QVtKh_krmTIWTHdIHhUq6wxNuzUkTKGG2AagCRem_Mpr2bdR">
+</p>
 
 Si queremos que este array tenga un número determinado de elementos colocamos tal numero dentro de los corchetes.
 
@@ -198,6 +211,9 @@ Si queremos que este array tenga un número determinado de elementos colocamos t
 int Pins[3];
 ```
 
+<p style="max-width: 740px; max-height: 380px" align="center">
+  <img  src="https://lh5.googleusercontent.com/OW69e_J01u4e2VnVWE5U3UD-3_162a1feztQ4YdzyL-0_S9_qfkmqta3Bg9XmFhEmTuyMBZMypv2tK7ikgpGZEID00vXJsJsCjpx480v1El89yudKdkCYgdIhEOJuUvF20RdAeLS">
+</p>
 
 Para agregar elementos en la declaración del array, los colocamos entre llaves separados por comas.
 
@@ -205,6 +221,9 @@ Para agregar elementos en la declaración del array, los colocamos entre llaves 
 int Pins[3] = {1,2,3};
 ```
 
+<p style="max-width: 740px; max-height: 380px" align="center">
+  <img  src="https://lh3.googleusercontent.com/OFSLvV0AMPYoKmqMFK8ImTyGgptvBF5nXPrvMi_UCIKgHpZhgBYndpDWCcpSZDU3ChBaEfiXYtTpnKCNVmBUHDNWL5L9KiDw8dBkrQNDo-jwskR1YGbp-qp-9xAj9U4nz3sTSaO_">
+</p>
 
 Para acceder a cada uno de los elementos del array. sólo hay que colocar el índice de este entre los corchetes, recordar que el primer índice del array es 0.
 
@@ -212,7 +231,9 @@ Para acceder a cada uno de los elementos del array. sólo hay que colocar el ín
 Pins[índice];
 ```
 
-
+<p style="max-width: 740px; max-height: 380px" align="center">
+  <img  src="https://lh5.googleusercontent.com/1bn6K-hL0bOUlDBkHqPE4acGqXoHrUWOxhvGkHGv3Ot6WvknnfpqQ6KwezT3T9J4VwBiTaT2S5i-j_GOpjPyhgPTE_BbAJ5nlt5KdBH4DgrMA-ktCMMd7RpE1lqCP7fFBB0NB6wJ">
+</p>
 
 ## Funciones
 
@@ -306,4 +327,3 @@ Una línea de comentario empieza con // y terminan con la siguiente línea de c�
 Una línea de comentario se utiliza a menudo después de una instrucción, para proporcionar más información acerca de lo que hace ésta o para recordarla más adelante.
 
 Con esto hemos finalizado el presente artículo, los espero en el siguiente para aprender más de  Arduino.
-
