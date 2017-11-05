@@ -144,8 +144,7 @@ Como vimos anteriormente existen fuentes de voltaje continuo y alterno, los leds
 
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-	<img  src="https://lh4.googleusercontent.com/t3ptGAVkh-J1TMw3IlAsZjOESan256qooEdooAUhgo2Yy758keUMPVQFmZlIBetElXpw41LuBF40t5GF76Z9dvc5GVvBHWUwesjmwTnckZqS5axSM_nB4oNIsnLO1aH1HOHTGILs
-">
+	<img  src="https://lh4.googleusercontent.com/t3ptGAVkh-J1TMw3IlAsZjOESan256qooEdooAUhgo2Yy758keUMPVQFmZlIBetElXpw41LuBF40t5GF76Z9dvc5GVvBHWUwesjmwTnckZqS5axSM_nB4oNIsnLO1aH1HOHTGILs">
 </p>
 
 Si los conectamos correctamente, estos funcionarán sin ningún problema, pero si los conectamos al revés, el led se puede fundir. 
@@ -244,6 +243,6 @@ El resistor existente cuyo valor se acerca más a nuestro valor calculado de 225
 Los dos primeros números serán 2 y 2 (rojo rojo) y una potencia de 10 elevado a la 1 (marrón)
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-	<img   src="https://lh6.googleusercontent.com/-Jl4DAsZkbsZCKnKXuthWJvai2GEwNGlWOr6p520Pd6_G8FR-3SozkCEBtOyL-40fzOpWaDRauNd4wH0hgrgyot-SGkyhiwgeVba5EMb-5kpp">
+	<img   src="https://lh5.googleusercontent.com/BiZ94854Dpuvo-kGtHf-CbDNH8PwOgj6auMO6Bm_R5ulX2lug0eHTtfUGYMStDW4JsXh5VeBbkUOgapTLXrK79vri1X5WpJNHX_HiFnjAEtvdLPE4m61hTaDWLTBwZHAmWnaGN9L">
 </p>
 
