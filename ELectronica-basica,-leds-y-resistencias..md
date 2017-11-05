@@ -55,13 +55,14 @@ Es el voltaje en el que la magnitud y dirección varían cíclicamente. La forma
   <img   src="https://github.com/NestorPlasencia/rm_images/blob/master/voltajeac.gif">
 </p>
 
+Como ejemplo de un voltaje AC tenemos a la electricidad que llega a los hogares, en las tomas de corriente donde se conectan nuestros electrodomésticos. Otro ejemplo son las señales de audio y radio transmitidas por los cables eléctricos.
+
 En la siguiente gráfica vamos a apreciar la diferencia de estos dos tipos de voltaje.
 
 <p style="max-width: 740px; max-height: 380px" align="center">
   <img   src="https://github.com/NestorPlasencia/rm_images/blob/master/comparacion.gif">
 </p>
 
-Como ejemplo de un voltaje AC tenemos a la electricidad que llega a los hogares, en las tomas de corriente donde se conectan nuestros electrodomésticos. Otro ejemplo son las señales de audio y radio transmitidas por los cables eléctricos.
  
 ## Corriente 
  
@@ -103,7 +104,7 @@ El siguiente triángulo, sirve para obtener los valores de Voltaje, Intensidad d
 Si queremos obtener el voltaje ocultamos V y el resultado es Intensidad de corriente por resistencia.
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-<img   src="https://lh6.googleusercontent.com/YspBgfEKTkwf6o9Ah36OWDYpJtK8UtxKFb3ThHxmc7UH0M44ivMo3L2b9AcnYxSgUAitNVEYdKPc-25id21EYu1T2lyNcw2Fxxv1iMNFrj2H4OLcezJvKWDIu7RDPIozT9oUUBRZcOdFmw0qGg">
+<img width="150px"   src="https://lh6.googleusercontent.com/YspBgfEKTkwf6o9Ah36OWDYpJtK8UtxKFb3ThHxmc7UH0M44ivMo3L2b9AcnYxSgUAitNVEYdKPc-25id21EYu1T2lyNcw2Fxxv1iMNFrj2H4OLcezJvKWDIu7RDPIozT9oUUBRZcOdFmw0qGg">
 </p>
 
 ```cpp
@@ -112,7 +113,7 @@ V = I x R
 Si queremos obtener la intensidad de corriente ocultamos I y el resultado es voltaje entre resistencia.
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-<img   src="https://lh6.googleusercontent.com/RRKAa7ko_3dCGnEg3uXXjlRxWk8DJxM2_AM_l7v5dTDjCdtLzBOUIYxWoZlzJM_LpdyThEqbiq7TwAI0JfXPhTY5HxPBkSPM-Rnrsb4sqhtsBowB3bqNIP22sGcrhP7UrAUn3tEXkFUS2KbevQ">
+<img  width="150px"  src="https://lh6.googleusercontent.com/RRKAa7ko_3dCGnEg3uXXjlRxWk8DJxM2_AM_l7v5dTDjCdtLzBOUIYxWoZlzJM_LpdyThEqbiq7TwAI0JfXPhTY5HxPBkSPM-Rnrsb4sqhtsBowB3bqNIP22sGcrhP7UrAUn3tEXkFUS2KbevQ">
 </p>
 
 ```cpp
@@ -122,7 +123,7 @@ I = V/R
 Y si queremos obtener la resistencia ocultamos R y el resultado es Voltaje entre Intensidad de corriente.
  
 <p style="max-width: 740px; max-height: 380px" align="center">
-<img   src="https://lh5.googleusercontent.com/e6AZmPMyRMp1yS9R5AjViS--AFaH3N1DKVTa4Xt5SQ0zJ7p3Ur8iKSFqjjYS6CFyPIkKD3uTZs_TYIh3ym0zdU4pzVpRpgh8UK_NJUhdSwsUOObNxz9jeifwnFPlY3y5KSxr0Eu1kCHN_FBAJw">
+<img width="150px"  src="https://lh5.googleusercontent.com/e6AZmPMyRMp1yS9R5AjViS--AFaH3N1DKVTa4Xt5SQ0zJ7p3Ur8iKSFqjjYS6CFyPIkKD3uTZs_TYIh3ym0zdU4pzVpRpgh8UK_NJUhdSwsUOObNxz9jeifwnFPlY3y5KSxr0Eu1kCHN_FBAJw">
 </p>
 
 ```cpp
