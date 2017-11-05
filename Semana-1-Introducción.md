@@ -206,7 +206,7 @@ Todos los días realizamos centenares de clicks. Internamente el mouse contiene 
 En los circuitos electrónicos es común soldar los componentes a las tarjetas electrónicas, para no tener que hacer este tedioso trabajo utilizaremos una protoboard que nos ayudará a conectar los componentes sin necesidad de soldarlos, y de esta manera poder reutilizarlos.
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-  <img  src="https://lh5.googleusercontent.com/qAfBY3-S38YomThm-_6F5fy7ALnquh3pT2sGfM-RbULRBNRIrAvjNB59VfG2mdqVz38WMZX-JbCTsYrEjXHLQO7N72VWo8-kvv7CV4s2FNpTwuig2UPxs3ZsUZu2KCWjjEPOnr3g-tZZCWczVg">
+  <img  height="250px" src="https://lh5.googleusercontent.com/qAfBY3-S38YomThm-_6F5fy7ALnquh3pT2sGfM-RbULRBNRIrAvjNB59VfG2mdqVz38WMZX-JbCTsYrEjXHLQO7N72VWo8-kvv7CV4s2FNpTwuig2UPxs3ZsUZu2KCWjjEPOnr3g-tZZCWczVg">
 </p>
 
 [Comprar Protoboard](http://www.naylampmechatronics.com/accesorios-y-prototipado/14-protoboard-400.html)
