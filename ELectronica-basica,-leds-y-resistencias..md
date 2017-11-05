@@ -25,7 +25,7 @@ Es una magnitud física que impulsa a los electrones a lo largo de un conductor 
 En una abstracción el voltaje estaría representado por la velocidad con la que circulan las partículas cargadas en el conductor. Mientras más voltaje mayor será la velocidad.
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-  <img   src="https://github.com/NestorPlasencia/rm_images/blob/master/voltajecircuits.gif">
+  <img   src="https://github.com/NestorPlasencia/rm_images/blob/master/voltaje.gif">
 </p>
 
 <p style="max-width: 740px; max-height: 380px" align="center">
