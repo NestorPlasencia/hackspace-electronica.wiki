@@ -1,5 +1,3 @@
-# ELectronica Basica
-
 ## ¿Qué es la electrónica?
 
 La electrónica estudia sistemas cuyo funcionamiento se basa en la conducción y el control del flujo de los electrones u otras partículas cargadas eléctricamente a través de un conductor.
