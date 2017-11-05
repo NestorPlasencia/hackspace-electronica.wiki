@@ -136,7 +136,7 @@ Las luces LED, ya no son algo desconocido, los encontramos en el dia a dia, en l
 
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-	<img  width="150px"  src="https://lh5.googleusercontent.com/usJ43FRf4vALB_c2YAn5auRHduZcDK0d2ZlpOThSCZthKnlaAhh5Ok9DiNTwz9-mv-tgMXNYZSBi0Eqeff0nIEMqJiql_USS8wXKt3VVn4dVy1UTEwBG8s7mbt3rRddUq4Hu0T1i">
+	<img  src="https://lh5.googleusercontent.com/usJ43FRf4vALB_c2YAn5auRHduZcDK0d2ZlpOThSCZthKnlaAhh5Ok9DiNTwz9-mv-tgMXNYZSBi0Eqeff0nIEMqJiql_USS8wXKt3VVn4dVy1UTEwBG8s7mbt3rRddUq4Hu0T1i">
 </p>
 
 
@@ -144,7 +144,7 @@ Como vimos anteriormente existen fuentes de voltaje continuo y alterno, los leds
 
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-	<img  width="150px"  src="https://lh4.googleusercontent.com/t3ptGAVkh-J1TMw3IlAsZjOESan256qooEdooAUhgo2Yy758keUMPVQFmZlIBetElXpw41LuBF40t5GF76Z9dvc5GVvBHWUwesjmwTnckZqS5axSM_nB4oNIsnLO1aH1HOHTGILs
+	<img  src="https://lh4.googleusercontent.com/t3ptGAVkh-J1TMw3IlAsZjOESan256qooEdooAUhgo2Yy758keUMPVQFmZlIBetElXpw41LuBF40t5GF76Z9dvc5GVvBHWUwesjmwTnckZqS5axSM_nB4oNIsnLO1aH1HOHTGILs
 ">
 </p>
 
@@ -152,11 +152,11 @@ Si los conectamos correctamente, estos funcionarán sin ningún problema, pero s
 
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-	<img  width="150px"  src="https://lh4.googleusercontent.com/XqbTNNrnrKD2M3VuqaPiYxKavIot5N-2WjXhaILwaLPdeES0b3Yqt5T_FUzQiUcs6kynXw5Mm5l03lA7n3QLPezXySZ5HjtVjlme8WIagy8MnZCuLfOEk6x68nAOQTG_JdZGdDhD">
+	<img  src="https://lh4.googleusercontent.com/XqbTNNrnrKD2M3VuqaPiYxKavIot5N-2WjXhaILwaLPdeES0b3Yqt5T_FUzQiUcs6kynXw5Mm5l03lA7n3QLPezXySZ5HjtVjlme8WIagy8MnZCuLfOEk6x68nAOQTG_JdZGdDhD">
 </p>
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-	<img  width="150px"  src="https://lh4.googleusercontent.com/eGnhHX4zKe5Ek4tCbG3k9U4q0yIe8DWUtr2MknqEp72alFEQbK37NJ23oei2rRGGM-2qvd_9gaoBBtU4Fx4mHq6P2eJ7GxE_BlMWByUqALCnQ-F-HS5O78QfCxSiMH8DE5H4N_lg">
+	<img  src="https://lh4.googleusercontent.com/eGnhHX4zKe5Ek4tCbG3k9U4q0yIe8DWUtr2MknqEp72alFEQbK37NJ23oei2rRGGM-2qvd_9gaoBBtU4Fx4mHq6P2eJ7GxE_BlMWByUqALCnQ-F-HS5O78QfCxSiMH8DE5H4N_lg">
 </p>
 Un led posee un ánodo y un cátodo que irán conectados a positivo y negativo, respectivamente, comúnmente el ánodo se identifica como pin de conexión más largo del diodo LED. 
 
@@ -170,7 +170,7 @@ Tener en cuenta que cuando se habla de negativo es una conexión a la tierra o G
 Otra aspecto importante de un led es el voltaje con el que se alimenta, generalmente está entre 1.7 y 3.3 voltios y una corriente de entre 10 y 20 miliamperios. 
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-	<img  width="150px"  src="https://lh6.googleusercontent.com/xnmNth29og9XGR7kuBYDTpx6hE93evFZWJqRcl7OAKVQBmAy4bONk0GnosFcRmOqNfTcqrjes0vEaB6RErszFneXST-quMcI3NpelAxAIXbnRdHHDeSFj-dmwn7CwXFuovuiM5cC">
+	<img   src="https://lh6.googleusercontent.com/xnmNth29og9XGR7kuBYDTpx6hE93evFZWJqRcl7OAKVQBmAy4bONk0GnosFcRmOqNfTcqrjes0vEaB6RErszFneXST-quMcI3NpelAxAIXbnRdHHDeSFj-dmwn7CwXFuovuiM5cC">
 </p>
 
 ## Conexion LED - ARDUINO
@@ -187,7 +187,7 @@ Utilizaremos el siguiente circuito electrónico. Tenemos una fuente de voltaje d
 
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-	<img  width="150px"  src="https://lh4.googleusercontent.com/E634KefUTU62whVLeyioK9uurp2NjnJ8aHm8Fog-_4Bt1mB1m2mZajaxD5m-3tcsUvWQCT6KAD9PKNe8tasPjtmeT6w8KE29NFMXnzmzTTjtYFBO9gsoYelCQPNwonPqtQcLC4MS">
+	<img src="https://lh4.googleusercontent.com/E634KefUTU62whVLeyioK9uurp2NjnJ8aHm8Fog-_4Bt1mB1m2mZajaxD5m-3tcsUvWQCT6KAD9PKNe8tasPjtmeT6w8KE29NFMXnzmzTTjtYFBO9gsoYelCQPNwonPqtQcLC4MS">
 </p>
 
 Utilizaremos un voltaje de 2.3 V para el LED y una corriente de 12 mA o 0.00012 A. Como observamos el LED solo usará 2.3 V de los 5 V que brinda las salidas digitales de Arduino, eso significa que el resistor debe utilizar los 2.7 V restantes.
@@ -199,7 +199,7 @@ Utilizaremos un voltaje de 2.3 V para el LED y una corriente de 12 mA o 0.00012 
 Entonces tenemos los valores de voltaje y corriente, aplicaremos la ley de ohm para encontrar el valor de la resistencia. En el resistor debe haber 2.7 V y una corriente de 12 mA que equivale a 0.012 A, al efectuar la división el resultado es de 225 ohm.
 	
 <p style="max-width: 740px; max-height: 380px" align="center">
-	<img  width="150px"  src="https://lh5.googleusercontent.com/l5rE5XHLM6AEMiZMaEyFE3uYvcMti36ydH8Kb-FD78uRiwTMJd8Tm3NjPJVk7lgzOYfGTGGftgDcFtNbD99w-cOq_OdqY3-POtQNiRD1AycW9CzHDSDfCJl1ZNPXdO_F81Oa708w">
+	<img  src="https://lh5.googleusercontent.com/l5rE5XHLM6AEMiZMaEyFE3uYvcMti36ydH8Kb-FD78uRiwTMJd8Tm3NjPJVk7lgzOYfGTGGftgDcFtNbD99w-cOq_OdqY3-POtQNiRD1AycW9CzHDSDfCJl1ZNPXdO_F81Oa708w">
 </p>
 
 ```cpp
@@ -218,13 +218,13 @@ Los resistores no son todos iguales, tienen muchos colores, esto se debe a que t
 
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-	<img  width="150px"  src="https://lh6.googleusercontent.com/ymNpkZZDQs58euIKs4r-sMLXDBlkwCRqY2GDFTyXXKCzMPTGvYphjP2uylG43shKqKAfUCxVEvUb8rtyy5RyAfuhO0FwrAX5poznfPcdiWtovQY1GWn8ZkVPXYnrVJJPY-RHcmB1">
+	<img   src="https://lh6.googleusercontent.com/ymNpkZZDQs58euIKs4r-sMLXDBlkwCRqY2GDFTyXXKCzMPTGvYphjP2uylG43shKqKAfUCxVEvUb8rtyy5RyAfuhO0FwrAX5poznfPcdiWtovQY1GWn8ZkVPXYnrVJJPY-RHcmB1">
 </p>
 
 En la tabla siguiente se aprecia el valor de cada color. Cada resistor cuenta con 4 líneas de color.
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-	<img  width="150px"  src="https://lh6.googleusercontent.com/RF9NHddal2VZgOELChzooopHKjQQepeWwlUMjGR5f_Yazy8BX_JUkzNb_aXwTfRln52NeEQmtm60bq0gBqSk5ZqRKZo41GwQZx4k8lqtpJvU7t_zpZkhAkbGaE_3OHWYGXsOav83">
+	<img   src="https://lh6.googleusercontent.com/RF9NHddal2VZgOELChzooopHKjQQepeWwlUMjGR5f_Yazy8BX_JUkzNb_aXwTfRln52NeEQmtm60bq0gBqSk5ZqRKZo41GwQZx4k8lqtpJvU7t_zpZkhAkbGaE_3OHWYGXsOav83">
 </p>
 
 La primer y segunda líneas las tomamos como un número de dos cifras, en el ejemplo seria 15 la tercera línea es un multiplicador por una potencia de 10 en el ejemplo sería por 100 
@@ -244,5 +244,6 @@ El resistor existente cuyo valor se acerca más a nuestro valor calculado de 225
 Los dos primeros números serán 2 y 2 (rojo rojo) y una potencia de 10 elevado a la 1 (marrón)
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-	<img  width="150px"  src="https://lh6.googleusercontent.com/-Jl4DAsZkbsZCKnKXuthWJvai2GEwNGlWOr6p520Pd6_G8FR-3SozkCEBtOyL-40fzOpWaDRauNd4wH0hgrgyot-SGkyhiwgeVba5EMb-5kpp">
+	<img   src="https://lh6.googleusercontent.com/-Jl4DAsZkbsZCKnKXuthWJvai2GEwNGlWOr6p520Pd6_G8FR-3SozkCEBtOyL-40fzOpWaDRauNd4wH0hgrgyot-SGkyhiwgeVba5EMb-5kpp">
 </p>
+
