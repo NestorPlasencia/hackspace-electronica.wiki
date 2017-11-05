@@ -157,13 +157,14 @@ Si los conectamos correctamente, estos funcionarán sin ningún problema, pero s
 <p style="max-width: 740px; max-height: 380px" align="center">
 	<img  src="https://lh4.googleusercontent.com/eGnhHX4zKe5Ek4tCbG3k9U4q0yIe8DWUtr2MknqEp72alFEQbK37NJ23oei2rRGGM-2qvd_9gaoBBtU4Fx4mHq6P2eJ7GxE_BlMWByUqALCnQ-F-HS5O78QfCxSiMH8DE5H4N_lg">
 </p>
+
 Un led posee un ánodo y un cátodo que irán conectados a positivo y negativo, respectivamente, comúnmente el ánodo se identifica como pin de conexión más largo del diodo LED. 
 
 Tener en cuenta que cuando se habla de negativo es una conexión a la tierra o GND.
 
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-	<img  width="150px"  src="https://lh5.googleusercontent.com/J2lPLitfAcrKk74AvKSqv3tMlpGfgGg8l25ln2fHdNJU07kUhoP0oIQRxz24WQ2ujzAD44NKL21YJsXAEhgct6k0gcQqgXas3trtXyspUR4_9bt85uc5UGGHBAC0Ke5eQcQuqqW7">
+	<img src="https://lh5.googleusercontent.com/J2lPLitfAcrKk74AvKSqv3tMlpGfgGg8l25ln2fHdNJU07kUhoP0oIQRxz24WQ2ujzAD44NKL21YJsXAEhgct6k0gcQqgXas3trtXyspUR4_9bt85uc5UGGHBAC0Ke5eQcQuqqW7">
 </p>
 
 Otra aspecto importante de un led es el voltaje con el que se alimenta, generalmente está entre 1.7 y 3.3 voltios y una corriente de entre 10 y 20 miliamperios. 
@@ -186,7 +187,7 @@ Utilizaremos el siguiente circuito electrónico. Tenemos una fuente de voltaje d
 
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-	<img src="https://lh4.googleusercontent.com/E634KefUTU62whVLeyioK9uurp2NjnJ8aHm8Fog-_4Bt1mB1m2mZajaxD5m-3tcsUvWQCT6KAD9PKNe8tasPjtmeT6w8KE29NFMXnzmzTTjtYFBO9gsoYelCQPNwonPqtQcLC4MS">
+	<img  src="https://lh5.googleusercontent.com/l5rE5XHLM6AEMiZMaEyFE3uYvcMti36ydH8Kb-FD78uRiwTMJd8Tm3NjPJVk7lgzOYfGTGGftgDcFtNbD99w-cOq_OdqY3-POtQNiRD1AycW9CzHDSDfCJl1ZNPXdO_F81Oa708w">
 </p>
 
 Utilizaremos un voltaje de 2.3 V para el LED y una corriente de 12 mA o 0.00012 A. Como observamos el LED solo usará 2.3 V de los 5 V que brinda las salidas digitales de Arduino, eso significa que el resistor debe utilizar los 2.7 V restantes.
@@ -198,7 +199,7 @@ Utilizaremos un voltaje de 2.3 V para el LED y una corriente de 12 mA o 0.00012 
 Entonces tenemos los valores de voltaje y corriente, aplicaremos la ley de ohm para encontrar el valor de la resistencia. En el resistor debe haber 2.7 V y una corriente de 12 mA que equivale a 0.012 A, al efectuar la división el resultado es de 225 ohm.
 	
 <p style="max-width: 740px; max-height: 380px" align="center">
-	<img  src="https://lh5.googleusercontent.com/l5rE5XHLM6AEMiZMaEyFE3uYvcMti36ydH8Kb-FD78uRiwTMJd8Tm3NjPJVk7lgzOYfGTGGftgDcFtNbD99w-cOq_OdqY3-POtQNiRD1AycW9CzHDSDfCJl1ZNPXdO_F81Oa708w">
+	<img   src="https://lh6.googleusercontent.com/ymNpkZZDQs58euIKs4r-sMLXDBlkwCRqY2GDFTyXXKCzMPTGvYphjP2uylG43shKqKAfUCxVEvUb8rtyy5RyAfuhO0FwrAX5poznfPcdiWtovQY1GWn8ZkVPXYnrVJJPY-RHcmB1">
 </p>
 
 ```cpp
@@ -217,7 +218,7 @@ Los resistores no son todos iguales, tienen muchos colores, esto se debe a que t
 
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-	<img   src="https://lh6.googleusercontent.com/ymNpkZZDQs58euIKs4r-sMLXDBlkwCRqY2GDFTyXXKCzMPTGvYphjP2uylG43shKqKAfUCxVEvUb8rtyy5RyAfuhO0FwrAX5poznfPcdiWtovQY1GWn8ZkVPXYnrVJJPY-RHcmB1">
+	<img   src="https://lh6.googleusercontent.com/RF9NHddal2VZgOELChzooopHKjQQepeWwlUMjGR5f_Yazy8BX_JUkzNb_aXwTfRln52NeEQmtm60bq0gBqSk5ZqRKZo41GwQZx4k8lqtpJvU7t_zpZkhAkbGaE_3OHWYGXsOav83">
 </p>
 
 En la tabla siguiente se aprecia el valor de cada color. Cada resistor cuenta con 4 líneas de color.
