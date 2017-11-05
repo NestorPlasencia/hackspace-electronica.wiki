@@ -140,7 +140,7 @@ En la programación de microcontroladores es normal que el programa principal se
 
 Una variable es la manera de codificar, representar y almacenar un valor o un valor dentro de un programa y así facilitar su manipulación. Las variables son almacenadas en la memoria del microcontrolador. Para que Arduino consiga realizar las tareas que le asignamos necesita el procesamiento e interpretación de estos datos.  
 
-```c_cpp
+```cpp
 byte  a = 5;
 ```
 
@@ -183,7 +183,7 @@ La sintaxis para declarar un array es simple solo agregamos corchetes al nombre 
 
 #### Variable
 
-```c_cpp
+```cpp
 int Pin;
 ```
 
@@ -191,7 +191,7 @@ int Pin;
   <img  src="https://lh5.googleusercontent.com/tWTpMWIKYrbeVZpTPA5vW3GE2jwTSrAi6CV7SsLSwIjCitUH7ITo7ZEFu4ctzk3KGD42jaW_yg3H12AtFAHjXQLx8ANXn5m4cscTnAmEuRSejAkC9m8kEwApAIMG5bQeCGePmniG">
 </p>
 
-```c_cpp
+```cpp
 int Pin = 5;
 ```
 
@@ -201,7 +201,7 @@ int Pin = 5;
 
 #### Array
 
-```c_cpp
+```cpp
 int Pins[];
 ```
 
@@ -211,7 +211,7 @@ int Pins[];
 
 Si queremos que este array tenga un número determinado de elementos colocamos tal numero dentro de los corchetes.
 
-```c_cpp
+```cpp
 int Pins[3];
 ```
 
@@ -221,7 +221,7 @@ int Pins[3];
 
 Para agregar elementos en la declaración del array, los colocamos entre llaves separados por comas.
 
-```c_cpp
+```cpp
 int Pins[3] = {1,2,3};
 ```
 
@@ -231,7 +231,7 @@ int Pins[3] = {1,2,3};
 
 Para acceder a cada uno de los elementos del array. sólo hay que colocar el índice de este entre los corchetes, recordar que el primer índice del array es 0.
 
-```c_cpp
+```cpp
 Pins[índice];
 ```
 
@@ -245,7 +245,7 @@ Una función es un bloque de código que tiene un conjunto de instrucciones que 
 
 Poseen la siguiente estructura
 
-```c_cpp
+```cpp
 type name (parámetros)
 {
 	Instrucción 1;
@@ -267,7 +267,7 @@ Todas las instrucciones pertenecientes a la función son declaradas dentro de do
 
 Si la función retorna un valor al programa principal, se utiliza la palabra clave return.
  
-```c_cpp
+```cpp
 int suma (int a, int b)
 {
 	return a+b;
@@ -279,7 +279,7 @@ La estructura básica de un programa en Arduino es bastante simple y se compone 
 
 La primera función es void setup() es la parte encargada de las configuraciones. Es la primera función a ejecutar al correr el programa en el microcontrolador, se ejecuta sólo una vez, y se utiliza para configurar o inicializar los pines en un modo de trabajo específico, de entrada o salida, además de la configuración de la comunicación y otras.
 
-```c_cpp
+```cpp
 void setup ()
 {
 	Configuración 1;
@@ -289,7 +289,7 @@ void setup ()
 
 La segunda es void loop(), como mencionamos antes la repetición constante de un grupo de instrucciones es fundamental en la programación en microcontroladores. void loop()  contiene las instrucciones que se ejecutaran continuamente como, lectura de entradas, señales de salida, etc. Esta función es el núcleo de todos los programas de Arduino y la que realiza la mayor parte de las tareas.
 
-```c_cpp
+```cpp
 void loop ()
 {
 	Instrucción 2;
@@ -305,7 +305,7 @@ Algunos elementos de sintaxis a tener en cuenta:
 
 Las llaves sirven para definir el inicio y el final de un bloque de instrucciones. Se utilizan para los bloques de programación setup(), loop(), funciones de usuario, etc.
 
-```c_cpp
+```cpp
 type function()
 {
 	instrucciones;
@@ -316,7 +316,7 @@ type function()
 
 El punto y coma “;” se utiliza para separar instrucciones y así poder ser interpretadas y compiladas. Muchas veces olvidamos de colocarlos y esto nos dará error al momento de compilar el programa.
 
-```c_cpp
+```cpp
 int x = 13;
 ```
 
@@ -324,7 +324,7 @@ int x = 13;
 
 Una línea de comentario empieza con // y terminan con la siguiente línea de código, las línea de comentarios son ignoradas por el programa y no ocupan espacio en la memoria.
 
-```c_cpp
+```cpp
 // Esto es un comentario
 ```
 
