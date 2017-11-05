@@ -68,7 +68,6 @@ Si el pulsador está presionado
   Encender Led
 Sino
   Apagar Led
-}
 ```
 
 Vayamos a codificar.
@@ -87,8 +86,8 @@ Configuramos el pin led como salida con `OUTPUT` y el pin pulsador como entrada 
 
 ```cpp
 void setup() {
-pinMode(led,OUTPUT);
-pinMode(pulsador,INPUT);
+  pinMode(led,OUTPUT);
+  pinMode(pulsador,INPUT);
 }
 ```
 
@@ -143,11 +142,11 @@ Necesitamos que el microcontrolador esté constantemente ejecutando este condici
 
 ```cpp
 void loop(){
-if(digitalRead(pulsador)==HIGH){
-  digitalWrite(led,HIGH);
-}else{
-  digitalWrite(led,LOW);
-}
+  if(digitalRead(pulsador)==HIGH){
+    digitalWrite(led,HIGH);
+  }else{
+    digitalWrite(led,LOW);
+  }
 }
 ```
 
@@ -187,10 +186,10 @@ Dentro de las llaves colocamos el parpadeo del led, utilizando `digitalWrite()` 
 
 ```cpp
 while(digitalRead(pulsador)==HIGH){
-   digitalWrite(led,HIGH);
-   delay(300);
-   digitalWrite(led,LOW);
-   delay(300);
+  digitalWrite(led,HIGH);
+  delay(300);
+  digitalWrite(led,LOW);
+  delay(300);
 }
 ```
 
@@ -198,11 +197,12 @@ Y como ya es costumbre todo este código lo añadiremos en la función `void loo
 
 ```cpp
 void loop(){
-while(digitalRead(pulsador)==HIGH){
-digitalWrite(led,HIGH);
+  while(digitalRead(pulsador)==HIGH){
+    digitalWrite(led,HIGH);
     delay(300);
     digitalWrite(led,LOW);
     delay(300);
+  }    
 }
 ```
 
