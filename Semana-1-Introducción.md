@@ -196,7 +196,7 @@ Utilizaremos resistores, estos son componentes electrónicos por los cuales la c
 Todos los días realizamos centenares de clicks. Internamente el mouse contiene unos componentes llamados pulsadores, en el entrenamiento utilizaremos solo uno.
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-  <img  src="https://lh5.googleusercontent.com/KHL_3Nzoj0vzPNIiP4m9YKjV_Y6JCJBRg0XDnnU6D_4iuqRRx47dDIGZstwd3coHi--GwbNjQt0KWzQZJRvq0phhI_t95iqV9jiSEMSWv_-GCt1Qyf1edpwk4wmpbcLNungEaW--1K-d2VhdJw">
+  <img  height="200px" src="https://lh5.googleusercontent.com/KHL_3Nzoj0vzPNIiP4m9YKjV_Y6JCJBRg0XDnnU6D_4iuqRRx47dDIGZstwd3coHi--GwbNjQt0KWzQZJRvq0phhI_t95iqV9jiSEMSWv_-GCt1Qyf1edpwk4wmpbcLNungEaW--1K-d2VhdJw">
 </p>
 
 [Comprar Pulsador](http://www.naylampmechatronics.com/accesorios-y-prototipado/211-pulsador-con-cubierta-para-kit.html)
