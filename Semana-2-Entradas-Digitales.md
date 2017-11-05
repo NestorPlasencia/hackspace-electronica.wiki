@@ -11,7 +11,7 @@ Primero conozcamos al pulsador, que cumnplira la funcion deentrada digital.
 Si tu pulsador tiene 4 pines como el que usaremos las conexiones son como se muestran.
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-  <img  src="https://github.com/NestorPlasencia/rm_images/blob/master/pulsador.gif">
+  <img  src="https://github.com/NestorPlasencia/rm_images/blob/master/pulsaror.gif">
 </p>
 
 Este es un pulsador con rebote, es decir solo hará la conexión entre dos puntos cuando lo presionemos, al dejarlo regresará automáticamente al estado de desconexión.
