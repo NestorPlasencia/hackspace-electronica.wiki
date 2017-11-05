@@ -28,6 +28,10 @@ En una abstracción el voltaje estaría representado por la velocidad con la que
   <img   src="https://github.com/NestorPlasencia/rm_images/blob/master/voltajecircuits.gif">
 </p>
 
+<p style="max-width: 740px; max-height: 380px" align="center">
+  <img   src="https://github.com/NestorPlasencia/rm_images/blob/master/voltajecircuits.gif">
+</p>
+
 Existen dos tipos de voltaje
 
 El primero es el 
@@ -40,9 +44,6 @@ Que es el flujo continuo de electrones a través de un conductor donde las carga
   <img   src="https://github.com/NestorPlasencia/rm_images/blob/master/voltajedc.gif">
 </p>
 
-<p style="max-width: 740px; max-height: 380px" align="center">
-  <img   src="https://github.com/NestorPlasencia/rm_images/blob/master/voltajecircuits.gif">
-</p>
 
 Muchos dispositivos necesitan corriente continua para funcionar, sobre todos los que llevan electrónica (equipos audiovisuales, computadores, etc.). Lo puedes encontrar en las baterías, pilas, salida de los cargadores de un computador. 
 
@@ -53,8 +54,6 @@ Es el voltaje en el que la magnitud y dirección varían cíclicamente. La forma
 <p style="max-width: 740px; max-height: 380px" align="center">
   <img   src="https://github.com/NestorPlasencia/rm_images/blob/master/voltajeac.gif">
 </p>
-
-
 
 En la siguiente gráfica vamos a apreciar la diferencia de estos dos tipos de voltaje.
 
