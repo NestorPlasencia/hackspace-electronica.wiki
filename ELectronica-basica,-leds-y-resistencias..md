@@ -10,7 +10,7 @@ La electrónica estudia sistemas cuyo funcionamiento se basa en la conducción y
 
 Ahora veamos algunos conceptos básicos de electrónica.
 
-Conductor eléctrico.
+## Conductor eléctrico.
 
 Es un cable de metal, comúnmente de cobre ya que posee una baja resistencia al flujo de electrones, los podemos encontrar en las conexiones eléctricas, en los cargadores, en  electrodomésticos, computadores, etc.
 
@@ -40,6 +40,10 @@ Que es el flujo continuo de electrones a través de un conductor donde las carga
   <img   src="https://github.com/NestorPlasencia/rm_images/blob/master/voltajedc.gif">
 </p>
 
+<p style="max-width: 740px; max-height: 380px" align="center">
+  <img   src="https://github.com/NestorPlasencia/rm_images/blob/master/voltajecircuits.gif">
+</p>
+
 Muchos dispositivos necesitan corriente continua para funcionar, sobre todos los que llevan electrónica (equipos audiovisuales, computadores, etc.). Lo puedes encontrar en las baterías, pilas, salida de los cargadores de un computador. 
 
 ### Voltaje AC
@@ -47,8 +51,10 @@ Muchos dispositivos necesitan corriente continua para funcionar, sobre todos los
 Es el voltaje en el que la magnitud y dirección varían cíclicamente. La forma de onda de la corriente alterna más comúnmente utilizada es la de una onda sinusoidal. 
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-  <img   src="https://github.com/NestorPlasencia/rm_images/blob/master/voltajecircuits.gif">
+  <img   src="https://github.com/NestorPlasencia/rm_images/blob/master/voltajeac.gif">
 </p>
+
+
 
 En la siguiente gráfica vamos a apreciar la diferencia de estos dos tipos de voltaje.
 
