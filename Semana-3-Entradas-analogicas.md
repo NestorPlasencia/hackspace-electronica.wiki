@@ -44,20 +44,19 @@ Vayamos a  [Circuits.io](https://www.tinkercad.com/circuits) , vamos a continuar
 Eliminaremos el  pulsador y el resistor.
 
 <p align="center">
-	<img  src="https://lh5.googleusercontent.com/48MkrkJarI1mJ3EuNv4P_3A3cTwZv9jtmshfHVbyq1XRmLEO1u3c8zzi8h4QOrSh3Q1jNA40-e90I5zCeSxGlYHjHpULV3uGmgIsHloYPF_jvyR15C2qNxbc1UYrlczZcGMi6bci">
+	<img  src="https://lh5.googleusercontent.com/fPLPYPxsdI9_ZtI5RBXk0UDbRMyNJ1EZzysLZcS9W1OlXNX51iH9a-yAI4ClaDS03jYE6bCdUi1WJZE4xQZ9MpvY5i7dZYkfU2OND32329XRj5QxOl5j3oOQkKqDLtQdR_shxETk">
 </p>
 
 En `+Components`, adicionamos esta vez un `Potentometer`, este será el potenciómetro que usaremos.
 
 <p align="center">
-	<img  src="https://lh5.googleusercontent.com/fPLPYPxsdI9_ZtI5RBXk0UDbRMyNJ1EZzysLZcS9W1OlXNX51iH9a-yAI4ClaDS03jYE6bCdUi1WJZE4xQZ9MpvY5i7dZYkfU2OND32329XRj5QxOl5j3oOQkKqDLtQdR_shxETk">
+	<img  src="https://lh4.googleusercontent.com/QVcidV8RrKpsI5x7-1Dj8Za9k701Q1UjH3Ius7I6oBuaKroYMh4xRe_Z4L_NTfaReElJwwhXbwFphbzXGZl4lYNY735VDBVV_IN5uWs308FY_VCyi0DwJjfc0Ic6gzdEq9ju5vi1">
 </p>
 
 Lo colocamos en la protoboard, teniendo en cuenta que cada terminal tenga un punto de conexión distinto, unimos los terminales extremos del potenciómetro a 5V y GND. Además unimos el terminal central a la entrada analógica A0.
 
-
 <p align="center">
-	<img  src="https://lh4.googleusercontent.com/QVcidV8RrKpsI5x7-1Dj8Za9k701Q1UjH3Ius7I6oBuaKroYMh4xRe_Z4L_NTfaReElJwwhXbwFphbzXGZl4lYNY735VDBVV_IN5uWs308FY_VCyi0DwJjfc0Ic6gzdEq9ju5vi1">
+	<img  src="https://lh5.googleusercontent.com/48MkrkJarI1mJ3EuNv4P_3A3cTwZv9jtmshfHVbyq1XRmLEO1u3c8zzi8h4QOrSh3Q1jNA40-e90I5zCeSxGlYHjHpULV3uGmgIsHloYPF_jvyR15C2qNxbc1UYrlczZcGMi6bci">
 </p>
 
 El algoritmo en este nuevo ejercicio consiste en que mediante el potenciómetro regulamos el tiempo de parpadeo del led.
