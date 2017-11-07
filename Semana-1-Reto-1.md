@@ -8,4 +8,4 @@ Si culminaste las sesiones anteriores, e hicistes el hola mundo en circuits.io, 
   <img  src="https://media.giphy.com/media/3ohBV4yL6LofZsHtgA/giphy.gif">
 </p>
 
-Para compartir en la parte superior derecha encontramos el botón `SHARE`, en `Invite People` generara un link que deberás compartir para cumplir con el primer reto.
+En la sección  `Code Editor` busca el botón de  `Download Code` descarga el código. Además  en la parte superior derecha encontramos el botón `SHARE`, aqui descargamos la imagen del diseño con `Snapshot of your design` y descarga la imagen. Puedes usar Drive o cualquier sistema de almacenamiento en la nube y enviarlo para poder evaluar tus archivos.
