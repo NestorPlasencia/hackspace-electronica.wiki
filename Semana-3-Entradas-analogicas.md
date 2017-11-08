@@ -92,7 +92,7 @@ Parpadeo(led,valor);
 ```
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-  <img   src="https://github.com/NestorPlasencia/rm_images/blob/master/algoritmoentradadigital.gif">
+  <img   src="https://github.com/NestorPlasencia/rm_images/blob/master/algoritmoentradanalogica.gif">
 </p>
 
 En `Code Editor` ejecutamos la simulación con `Upload and Run`.
