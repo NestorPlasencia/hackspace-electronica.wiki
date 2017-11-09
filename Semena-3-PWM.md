@@ -45,7 +45,7 @@ En Arduino no todos lo pines digitales pueden realizar esta función, para ident
 Para producir esta señal PWM, Arduino cuenta con una función llamada `analogWrite()`, esta función posee dos parámetros de entrada, el primero el pin digital por el cual se generará la señal, y el segundo parámetro es un número en una escala de 0 - 255, es así que, el  valor 0 no genera ninguna señal, para un 25% usamos 64, para un 50% el valor de 127, para un 75%, 191 y para un 100% 255.
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-  <img   src="https://github.com/NestorPlasencia/rm_images/blob/master/pwm.gif">
+  <img   src="https://github.com/NestorPlasencia/rm_images/blob/master/analogwrite.gif">
 </p>
 
 ## Brillo de led
