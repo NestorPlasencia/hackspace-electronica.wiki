@@ -12,3 +12,9 @@
 * [Salidas Digitales](https://github.com/NestorPlasencia/hackspace-electronica/wiki/Semana-2-Salidas-Digitales)
 * [Entradas Digitales](https://github.com/NestorPlasencia/hackspace-electronica/wiki/Semana-2-Entradas-Digitales)
 * [Reto 2](https://github.com/NestorPlasencia/hackspace-electronica/wiki/Semana-2-Reto-2)
+
+## Semana 3
+* [Entradas analogicas ](https://github.com/NestorPlasencia/hackspace-electronica/wiki/Semana-3-Entradas-analogicas) 
+* [PWM](https://github.com/NestorPlasencia/hackspace-electronica/wiki/Semena-3-PWM)
+* [Entradas Digitales](https://github.com/NestorPlasencia/hackspace-electronica/wiki/Semana-3-Led-RGB)
+* [Reto 3](https://github.com/NestorPlasencia/hackspace-electronica/wiki/Semana-3-Reto)
