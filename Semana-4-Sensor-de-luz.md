@@ -93,7 +93,7 @@ En `Code Editor` en la parte derecha encontrarás un botón `Serial Monitor` act
 En `Code Editor` ejecutamos la simulación con `Upload and Run` y movemos el indicador del sensor para ver los valores en el monitor serial.
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-  <img src="https://github.com/NestorPlasencia/rm_images/blob/master/algoritmorgb.gif">
+  <img src="https://github.com/NestorPlasencia/rm_images/blob/master/serialmonitor.gif">
 </p>
 
 Como vemos obtenemos un valor de 26 cuando está oscuro y un valor de 923 cuando está totalmente iluminado.
