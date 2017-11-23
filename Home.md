@@ -27,4 +27,4 @@ Aquí encontrarás una serie de artículos y tutoriales que te ayudarán a compl
 # Semana 4
 * [Sensor de luz](https://github.com/NestorPlasencia/hackspace-electronica/wiki/Semana-4-Sensor-de-luz) 
 * [Sensor de presencia y alarma](https://github.com/NestorPlasencia/hackspace-electronica/wiki/Semana-4-Sensor-PIR-y-Alarma)
-* [Reto 4](https://github.com/NestorPlasencia/rm_images/wiki/Semana-4-Reto)
+* [Reto 4](https://github.com/NestorPlasencia/rm_images/hackspace-electronica/Semana-4-Reto)
