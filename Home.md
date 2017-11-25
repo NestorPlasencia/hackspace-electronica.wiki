@@ -6,7 +6,7 @@
   <img  src="https://unioninformatica.org/wp-content/uploads/2017/07/robotica-robocup-san-luis-universidad-la-punta-union-informatica-004.jpg">
 </p>
 
-El aprender a programar cobra mayor importancia cada día, la revolución de la inteligencia artificial es inminente, no te quedes atrás, aprende los fundamentos de programación con acciones de la vida diaria basadas en la electrónica (Arduino). No esperes mas.  
+El aprender a programar cobra mayor importancia cada día, la revolución de la inteligencia artificial es inminente, no te quedes atrás, aprende los fundamentos de programación con acciones de la vida diaria basadas en la electrónica (Arduino). 
 
 # Semana 1
 * [Introducción ](https://github.com/NestorPlasencia/hackspace-electronica/wiki/Semana-1-Introducci%C3%B3n) 
