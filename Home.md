@@ -1,6 +1,6 @@
-<p style="max-width: 740px; max-height: 380px" align="center">
-<h2> Programación Real</h2>
-</p>
+
+<h1 style="text-align:center;">Programación Real</h1>
+
 
 <p style="max-width: 740px; max-height: 380px" align="center">
   <img  src="https://unioninformatica.org/wp-content/uploads/2017/07/robotica-robocup-san-luis-universidad-la-punta-union-informatica-004.jpg">
