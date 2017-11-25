@@ -1,10 +1,10 @@
-# Bienvenidos al CUP 2017 de HackScpace - Electronica
+# Programación Real
 
 <p style="max-width: 740px; max-height: 380px" align="center">
-  <img  src="https://www.tinkercad.com/img/electronics/overview.gif">
+  <img  src="https://unioninformatica.org/wp-content/uploads/2017/07/robotica-robocup-san-luis-universidad-la-punta-union-informatica-004.jpg">
 </p>
 
-Aquí encontrarás una serie de artículos y tutoriales que te ayudarán a completar los retos de las cuatro semanas de entrenamiento. 
+El aprender a programar cobra mayor importancia cada día, la revolución de la inteligencia artificial es inminente, no te quedes atrás, aprende los fundamentos de programación con acciones de la vida diaria basadas en la electrónica (Arduino). No esperes mas.  
 
 # Semana 1
 * [Introducción ](https://github.com/NestorPlasencia/hackspace-electronica/wiki/Semana-1-Introducci%C3%B3n) 
