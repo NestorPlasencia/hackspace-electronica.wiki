@@ -1,5 +1,5 @@
 
-<h1 style="text-align:center;">Programación Real</h1>
+<h1 style="text-align:center;">Entrenamiento Electronica</h1>
 
 
 <p style="max-width: 740px; max-height: 380px" align="center">
